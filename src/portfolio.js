@@ -16,6 +16,7 @@ const about = {
   social: {
     linkedin: 'https://www.linkedin.com/in/rahull44/',
     github: 'https://www.github.com/rinsccit',
+    gitlab: 'https://git.cs.dal.ca/sood1',
   },
 }
 

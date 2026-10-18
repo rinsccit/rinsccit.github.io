@@ -56,6 +56,18 @@ const About = () => {
               </a>
             )}
 
+            {social.gitlab && (
+              <a
+                href={social.gitlab}
+                aria-label='gitlab'
+                className='link link--icon'
+                target='_blank'
+                rel='noreferrer'
+                >
+                  <img src="/images/gitlab.png" alt="GitLab"/>
+              </a>
+            )}
+
             {social.linkedin && (
               <a
                 href={social.linkedin}

@@ -30,7 +30,7 @@ const platforms = [
 
 // Set each value to an image file name placed in public/images to show a photo
 const photos = {
-  introduction: '',
+  introduction: 'introduction.jpg',
   learning: 'WaitWell.png',
   platforms: 'socialmedia.png',
   privacy: 'privacy.jpeg',

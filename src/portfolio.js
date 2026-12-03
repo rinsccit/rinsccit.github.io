@@ -16,10 +16,25 @@ const about = {
   social: {
     linkedin: 'https://www.linkedin.com/in/rahull44/',
     github: 'https://www.github.com/rinsccit',
+    gitlab: 'https://git.cs.dal.ca/sood1',
   },
 }
 
 const education = [
+  {
+    institution: 'Dalhousie University',
+    university: 'Dalhousie University',
+    program: 'Bachelor of Applied Computer Science',
+    years: 'September 2026 - June 2028',
+    location: 'Halifax, Nova Scotia',
+    highlights: [
+      'Focusing on advanced computer science concepts, algorithms and software development practices.',
+      'Engaging in real-world projects and collaborative coursework to deepen understanding of computer science principles.',
+      'Develop programming, web development, database and technical problem solving skills to create practical technology solutions',
+      'Connect technical knowledge with project management, organizational strategy, communication and leadership.',
+      'Explore areas such as databases, web-centric computing, user-interface design, information security, data science and cloud computing.',
+    ],
+  },
   {
     institution: 'Nova Scotia Community College',
     university: 'Not Applicable',
@@ -32,7 +47,7 @@ const education = [
       'Applied classroom learning to practical portfolio and internship-oriented work.',
     ],
   },
-    {
+  {
     institution: 'Tecnia Institute of Advanced Studies',
     university: 'Guru Gobind Singh Indraprastha University',
     program: 'Master of Business Administration',
@@ -44,7 +59,7 @@ const education = [
       'Completed case study based on a real company with focus on Human Resources strategies.',
     ],
   },
-    {
+  {
     institution: 'Sri Guru Nanak Dev Khalsa College',
     university: ' Delhi University',
     program: 'Bachelor of Commerce (Pass)',
@@ -205,11 +220,21 @@ const volunteerExperience = [
       'Supported team coordination and smooth operations during community events.',
     ],
   },
+    {
+    company: 'Steele Wheels Motor Museum',
+    role: 'FamilySOS volunteer',
+    years: 'October 2026',
+    location: 'Edmonton, Alberta',
+    details: [
+      'Assisted with managing the children\'s section during community activities and events.',
+      'Helped maintain a clean, organised and welcoming environment for children and families.',
+    ],
+  },
 ]
 
 const experience = [
 {
-  company: 'Halifax Sport and Social Club',
+  company: 'Sport and Social Club',
   role: 'Game Coordinator',
   years: 'September 2024 - December 2025',
   location: 'Halifax, Nova Scotia',

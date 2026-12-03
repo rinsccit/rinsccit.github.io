@@ -18,9 +18,20 @@ import './Navbar.css';
 const Navbar = () => {
   const [{ themeName, toggleTheme }] = useContext(ThemeContext)
   const [showNavList, setShowNavList] = useState(false)
+  const [isIdentityPage, setIsIdentityPage] = useState(
+    window.location.hash === '#/digital-identity'
+  )
 
   const toggleNavList = () => setShowNavList(!showNavList)
   const closeNavList = () => setShowNavList(false)
+
+  useEffect(() => {
+    const handleHashChange = () =>
+      setIsIdentityPage(window.location.hash === '#/digital-identity')
+
+    window.addEventListener('hashchange', handleHashChange)
+    return () => window.removeEventListener('hashchange', handleHashChange)
+  }, [])
 
   useEffect(() => {
     if (!showNavList || window.innerWidth > 1024) return undefined
@@ -51,6 +62,18 @@ const Navbar = () => {
         id='nav-menu'
         className='nav__list'
       >
+        {isIdentityPage ? (
+          <li className='nav__list-item'>
+            <a
+              href='#top'
+              onClick={closeNavList}
+              className='link link--nav'
+            >
+              Home
+            </a>
+          </li>
+        ) : null}
+
         {education.length ? (
           <li className='nav__list-item'>
             <a
@@ -133,6 +156,16 @@ const Navbar = () => {
             </a>
           </li>
         ) : null}
+
+        <li className='nav__list-item'>
+          <a
+            href='#/digital-identity'
+            onClick={closeNavList}
+            className='link link--nav'
+          >
+            My Digital Identity
+          </a>
+        </li>
       </ul>
 
       <button

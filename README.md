@@ -66,7 +66,7 @@ npm run deploy
 ## Resume Button Behaviour
 
 - The portfolio uses one Resume button in the About section.
-- Clicking this button opens the curriculum vitae in a new tab.
+- Clicking this button opens the curriculum vitae/resume in a new tab.
 
 ## External Link Security
 
